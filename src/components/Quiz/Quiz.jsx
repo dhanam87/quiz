@@ -80,7 +80,7 @@ const Quiz = () => {
       ) : (
         <>
         
-          <h2>You Scored {score} out of {data.length}</h2>
+          <h2>You Scored {score} out of hello {data.length}</h2>
           <button onClick={reset}>Reset</button>
         </>
       )}
