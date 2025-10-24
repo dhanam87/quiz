@@ -1,0 +1,42 @@
+export const data = [
+  {
+    question: "What is the main purpose of React?",
+    option1: "To design databases",
+    option2: "To build user interfaces",
+    option3: "To manage operating systems",
+    option4: "To perform data analysis",
+    ans: 2,
+  },
+  {
+    question: "Which hook is used to perform side effects in React components?",
+    option1: "useState",
+    option2: "useMemo",
+    option3: "useEffect",
+    option4: "useRef",
+    ans: 3,
+  },
+  {
+    question: "What is the correct syntax to create a functional component in React?",
+    option1: "function App() { return <h1>Hello</h1>; }",
+    option2: "function: App() { <h1>Hello</h1> }",
+    option3: "function = App() => <h1>Hello</h1>",
+    option4: "component App() { return <h1>Hello</h1>; }",
+    ans: 1,
+  },
+  {
+    question: "What is the purpose of props in React?",
+    option1: "To manage component lifecycle",
+    option2: "To store component state",
+    option3: "To pass data from parent to child components",
+    option4: "To modify DOM directly",
+    ans: 3,
+  },
+  {
+    question: "Which of the following is used to render React components to the DOM?",
+    option1: "React.render()",
+    option2: "ReactDOM.render()",
+    option3: "ReactMount.render()",
+    option4: "RenderDOM.create()",
+    ans: 2,
+  },
+];
